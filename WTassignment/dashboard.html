@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard - CareerAI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand brand-logo" href="index.html">CareerAI</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center gap-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item nav-auth-area" id="nav-auth-area"><a class="nav-link" href="login.html">Login</a></li><li class="nav-item"><a class="btn btn-primary rounded-pill px-4" href="signup.html">Sign Up</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="dashboard-page">
+  <div class="container">
+    <h4 class="fw-bold mb-1">Welcome back, Rahul! 👋</h4>
+    <p class="text-muted mb-4">Ready to continue your career journey?</p>
+    <div class="row g-4">
+      <!-- LEFT COLUMN -->
+      <div class="col-lg-8">
+        <!-- Assessment Banner -->
+        <div class="assessment-banner mb-4">
+          <h5 class="fw-bold mb-1">Career Assessment</h5>
+          <p class="mb-3" style="opacity:0.85;font-size:0.9rem;">Take our comprehensive assessment to discover your ideal career path</p>
+          <a href="assessment.html" class="btn btn-light rounded-pill px-4 fw-semibold" style="color:var(--primary);">Start Career Assessment</a>
+          <div class="play-btn"><i class="bi bi-play-fill"></i></div>
+        </div>
+
+        <!-- Previous Results -->
+        <div class="dash-card mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h6 class="fw-bold mb-0"><i class="bi bi-clock-history me-2 text-primary"></i>Previous Results</h6>
+            <a href="result.html" class="small text-primary text-decoration-none">View All</a>
+          </div>
+          <div class="result-item">
+            <div>
+              <div class="fw-semibold">Software Developer</div>
+              <div class="text-muted" style="font-size:12px;">Completed on March 1, 2026</div>
+            </div>
+            <div class="text-end">
+              <div class="match-pct">95% Match</div>
+              <a href="result.html" class="small text-primary text-decoration-none">View Details</a>
+            </div>
+          </div>
+          <div class="result-item">
+            <div>
+              <div class="fw-semibold">Data Scientist</div>
+              <div class="text-muted" style="font-size:12px;">Completed on February 28, 2026</div>
+            </div>
+            <div class="text-end">
+              <div class="match-pct">88% Match</div>
+              <a href="result.html" class="small text-primary text-decoration-none">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="row g-3">
+          <div class="col-4">
+            <div class="stat-card">
+              <div class="feature-icon bg-blue-light mb-2 mx-auto"><i class="bi bi-graph-up-arrow"></i></div>
+              <div class="stat-num">3</div>
+              <div class="text-muted small">Assessments</div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="stat-card">
+              <div class="feature-icon bg-purple-light mb-2 mx-auto"><i class="bi bi-map"></i></div>
+              <div class="stat-num">5</div>
+              <div class="text-muted small">Career Paths</div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="stat-card">
+              <div class="feature-icon bg-pink-light mb-2 mx-auto"><i class="bi bi-book"></i></div>
+              <div class="stat-num">12</div>
+              <div class="text-muted small">Courses</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="col-lg-4">
+        <div class="profile-sidebar mb-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="avatar-lg">RK</div>
+            <div>
+              <div class="fw-bold">Rahul Kumar</div>
+              <div class="text-muted small">Undergraduate Student</div>
+            </div>
+          </div>
+          <a href="profile.html" class="sidebar-link"><i class="bi bi-person"></i> View Profile</a>
+          <a href="roadmap.html" class="sidebar-link"><i class="bi bi-map"></i> Career Roadmap</a>
+          <a href="#" class="sidebar-link" style="border:none;"><i class="bi bi-gear"></i> Settings</a>
+        </div>
+        <div class="profile-completion">
+          <div class="fw-bold mb-1">Profile Completion</div>
+          <div class="d-flex justify-content-between small mb-2">
+            <span>75% Complete</span><span>3/4 Steps</span>
+          </div>
+          <div style="height:6px;background:rgba(255,255,255,0.3);border-radius:3px;">
+            <div style="width:75%;height:100%;background:#fff;border-radius:3px;"></div>
+          </div>
+          <p class="small mt-2 mb-0" style="opacity:0.85;">Complete your profile to get better recommendations</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer-section py-5 mt-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <div class="brand-logo mb-2">CareerAI</div>
+        <p class="text-muted small">Smart Career Guidance Platform powered by AI to help you discover your perfect career path.</p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Contact Info</h6>
+        <ul class="list-unstyled footer-links">
+          <li><i class="bi bi-envelope me-2"></i>info@careerai.in</li>
+          <li><i class="bi bi-telephone me-2"></i>+91 80 4567 8900</li>
+          <li><i class="bi bi-geo-alt me-2"></i>Bangalore, Karnataka, India</li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Follow Us</h6>
+        <div class="social-icons d-flex gap-3 mt-2">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="mt-4"/>
+    <p class="text-center text-muted small mb-0">&copy; 2026 CareerAI. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
